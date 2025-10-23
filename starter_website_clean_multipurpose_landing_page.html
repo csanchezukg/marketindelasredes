@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marketing De Las Redes — Agencia de Marketing Digital</title>
+  <meta property="og:title" content="Marketing De Las Redes — Agencia de Marketing Digital" />
+  <meta property="og:description" content="Diseño web, contenido y SEO/SEM para hacer crecer tu negocio." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/og-cover.jpg" />
+  <meta property="og:url" content="https://tudominio.tld" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <meta name="description" content="A clean, fast, responsive landing page template you can customize in minutes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #d9f1fb;
+      --panel: #ffffff;
+      --panel-2:#f7fbff;
+      --text: #1f2937;
+      --muted:#475569;
+      --brand:#3b82f6;
+      --brand-2:#a78bfa;
+      --ok:#10b981;
+      --warn:#f59e0b;
+      --radius: 18px;
+      --shadow: 0 10px 30px rgba(0,0,0,.10);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0; font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji"; background:linear-gradient(180deg,var(--bg),#eaf6ff 40%); color:var(--text);}
+    a{color:inherit; text-decoration:none}
+    .container{max-width:1120px; margin:0 auto; padding:0 20px}
+    header{position:sticky; top:0; z-index:50; backdrop-filter:saturate(180%) blur(8px); background:rgba(11,18,32,.6); border-bottom:1px solid rgba(0,0,0,.08)}
+    .nav{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+    .brand{display:flex; align-items:center; gap:10px}
+    .logo{width:32px; height:32px; border-radius:8px; background:linear-gradient(135deg,var(--brand),var(--brand-2)); box-shadow:var(--shadow)}
+    .brand b{font-size:18px; letter-spacing:.2px}
+    .menu{display:flex; gap:18px; align-items:center}
+    .menu a{color:var(--muted)}
+    .btn{display:inline-flex; align-items:center; gap:8px; padding:10px 14px; border-radius:12px; background:linear-gradient(135deg,var(--brand),var(--brand-2)); color:#00111a; font-weight:700; box-shadow:var(--shadow); border:none}
+    .btn.secondary{background:#1f2a44; color:var(--text); box-shadow:none; border:1px solid rgba(0,0,0,.08)}
+    .hero{padding:72px 0 36px}
+    .hero .wrap{display:grid; grid-template-columns: 1.1fr .9fr; gap:40px; align-items:center}
+    .eyebrow{display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:999px; background:rgba(79,70,229,.15); color:#c7d2fe; font-weight:600; border:1px solid rgba(99,102,241,.25)}
+    .title{font-size:44px; line-height:1.12; margin:14px 0 10px; letter-spacing:.2px}
+    .title span{background:linear-gradient(135deg,var(--brand),var(--brand-2)); -webkit-background-clip:text; background-clip:text; color:transparent}
+    .lead{color:var(--muted); font-size:18px}
+    .cta{display:flex; gap:12px; margin-top:22px}
+    .hero .card{background:linear-gradient(180deg,var(--panel),var(--panel-2)); border:1px solid rgba(0,0,0,.08); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow)}
+    .code{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; color:#a5b4fc; background:#0a1020; border:1px solid rgba(0,0,0,.10); border-radius:14px; padding:14px; overflow:auto; white-space:pre; max-height:260px}
+    .badges{display:flex; gap:10px; margin-top:10px}
+    .badge{padding:6px 10px; border-radius:999px; background:#0d1428; color:var(--muted); border:1px solid rgba(0,0,0,.10); font-size:12px}
+    .section{padding:56px 0}
+    .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+    .card{background:linear-gradient(180deg,var(--panel),var(--panel-2)); border:1px solid rgba(0,0,0,.08); border-radius:var(--radius); padding:18px}
+    .card h3{margin:6px 0 8px}
+    .icon{width:36px; height:36px; border-radius:10px; background:linear-gradient(135deg,var(--brand),var(--brand-2)); box-shadow:var(--shadow)}
+    .check{display:inline-block; padding:6px 10px; border-radius:8px; background:rgba(16,185,129,.16); border:1px solid rgba(16,185,129,.4); color:#d1fae5; font-weight:700; font-size:12px}
+    .cta-panel{display:flex; flex-direction:column; gap:10px; align-items:center; text-align:center; padding:24px; border-radius:var(--radius); background:radial-gradient(80% 100% at 50% 0%, rgba(34,211,238,.18), rgba(79,70,229,.10) 60%, rgba(255,255,255,.04)); border:1px solid rgba(0,0,0,.10)}
+    form{display:grid; gap:10px;}
+    input, textarea{width:100%; padding:12px 14px; border-radius:12px; border:1px solid rgba(0,0,0,.10); background:#0a1020; color:var(--text)}
+    input::placeholder, textarea::placeholder{color:#7c8aa0}
+    .footer{padding:32px 0; border-top:1px solid rgba(0,0,0,.08); color:var(--muted); font-size:14px}
+    .mobile{display:none}
+    @media (max-width: 900px){
+      .hero .wrap{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .menu{display:none}
+      .mobile{display:flex; gap:10px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <b id="siteName">Marketing De Las Redes</b>
+      </div>
+      <nav class="menu" aria-label="Main">
+        <a href="#features">Servicios</a>
+        <a href="#pricing">Planes</a>
+        <a href="#contact">Contacto</a>
+        <a class="btn secondary" href="https://wa.me/50760000000?text=Hola%20quiero%20una%20consulta" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+      <div class="mobile">
+        <a class="btn secondary" href="#contact">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container wrap">
+        <div>
+          <span class="eyebrow">Agencia en Panamá • Social & Web</span>
+          <h1 class="title">Marketing de las <span>Redes Sociales</span></h1>
+          <p class="lead">Bienvenidos al portal. Creamos páginas web, contenidos y campañas en redes que atraen clientes y hacen crecer tu negocio.</p>
+          <div class="cta">
+            <a class="btn" href="#contact">Agenda una consulta</a>
+            <a class="btn secondary" href="#features">Ver servicios</a>
+          </div>
+          <div class="badges">
+            <span class="badge">Diseño web</span>
+            <span class="badge">Contenido & Social</span>
+            <span class="badge">SEO/SEM</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="check">Proyecto listo</div>
+          <pre class="code" aria-label="Cómo empezar">
+// Pasos rápidos:
+// 1) Escríbenos tus metas.
+// 2) Definimos plan y calendario.
+// 3) Lanzamos y medimos resultados.
+const agencia = {
+  nombre: "Marketing De Las Redes",
+  contacto: "hola@tuagencia.tld"
+}
+          </pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2 class="title" style="font-size:32px">Qué ofrecemos</h2>
+        <p class="lead">Aquí nacen las ideas que cambian el rumbo de tu negocio.</p>
+        <div class="grid" style="margin-top:16px">
+          <div class="card">
+            <div class="icon" aria-hidden="true"></div>
+            <h3>Diseño y creación de página web</h3>
+            <p class="lead">Sitios impactantes, rápidos y optimizados para brindar la mejor experiencia a tus usuarios.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true"></div>
+            <h3>Contenido de marketing</h3>
+            <p class="lead">Estrategias y piezas que atraen, educan y convierten: textos, imágenes y calendarios de contenido.</p>
+          </div>
+          <div class="card">
+            <div class="icon" aria-hidden="true"></div>
+            <h3>Posicionamiento SEO y SEM</h3>
+            <p class="lead">Visibilidad en buscadores con SEO técnico, contenidos y campañas pagas bien medidas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="container">
+        <div class="cta-panel">
+          <h2 class="title" style="font-size:28px; margin:0">Planes</h2>
+          <p class="lead" style="margin:6px 0 16px">Empieza hoy — escala cuando lo necesites.</p>
+          <div class="grid">
+            <div class="card">
+              <h3 style="margin:0">Presencia</h3>
+              <p class="lead">Landing page + redes.</p>
+              <h2>$0<span style="font-size:14px; color:var(--muted);"> /demo</span></h2>
+              <ul>
+                <li>1 página</li>
+                <li>Formularios y WhatsApp</li>
+                <li>Setup de Analytics</li>
+              </ul>
+              <a class="btn" href="#contact">Elegir Presencia</a>
+            </div>
+            <div class="card">
+              <h3 style="margin:0">Crecimiento</h3>
+              <p class="lead">Para pymes con foco en captación.</p>
+              <h2>$19<span style="font-size:14px; color:var(--muted);">/mes</span></h2>
+              <ul>
+                <li>Hasta 10 páginas</li>
+                <li>Blog y SEO on-page</li>
+                <li>Calendario de contenidos</li>
+              </ul>
+              <a class="btn" href="#contact">Elegir Crecimiento</a>
+            </div>
+            <div class="card">
+              <h3 style="margin:0">Empresa</h3>
+              <p class="lead">Soluciones a medida.</p>
+              <h2>Personalizado</h2>
+              <ul>
+                <li>Páginas ilimitadas</li>
+                <li>Integraciones</li>
+                <li>SEO, SEM y reporting</li>
+              </ul>
+              <a class="btn" href="#contact">Solicitar propuesta</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="grid" style="grid-template-columns:1.1fr .9fr; align-items:start">
+          <div>
+            <h2 class="title" style="font-size:32px">Tell us about your project</h2>
+            <p class="lead">Fill this out and we’ll get back within 1–2 business days.</p>
+            <form id="contactForm">
+              <label>
+                <span class="lead">Nombre</span>
+                <input required name="name" placeholder="Tu nombre" />
+              </label>
+              <label>
+                <span class="lead">Email</span>
+                <input required type="email" name="email" placeholder="tucorreo@example.com" />
+              </label>
+              <label>
+                <span class="lead">¿Qué necesitas?</span>
+                <textarea required name="message" rows="4" placeholder="Una web, redes, SEO…"></textarea>
+              </label>
+              <div class="cta" style="margin-top:0">
+                <button class="btn" type="submit">Enviar mensaje</button>
+                <a class="btn secondary" href="mailto:contacto@tuagencia.tld?subject=Consulta&body=Hola,%20necesito...">Escribir por email</a>
+                <a class="btn secondary" href="https://wa.me/50760000000?text=Hola%20equipo%20de%20Marketing%20De%20Las%20Redes" target="_blank" rel="noopener">WhatsApp</a>
+              </div>
+              <p id="formNote" class="lead" style="display:none; margin:10px 0 0; color:#16a34a">¡Gracias! Te contactaremos pronto.</p>
+            </form>
+          </div>
+          <div class="card">
+            <h3 style="margin:0 0 6px">Qué incluye</h3>
+            <ul class="lead">
+              <li>✔ Colores y logo de tu marca</li>
+              <li>✔ Diseño responsive (móvil → escritorio)</li>
+              <li>✔ SEO on‑page básico</li>
+              <li>✔ Conexión a analíticas</li>
+              <li>✔ Despliegue en tu dominio</li>
+            </ul>
+            <p class="lead" style="margin-top:10px">Prefer a framework? We can port this to React/Next.js or WordPress later.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap">
+      <div>© <span id="year"></span> <span id="brand">Acme</span>. All rights reserved.</div>
+      <div style="display:flex; gap:10px">
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Privacy">Privacy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('brand').textContent = document.getElementById('siteName').textContent;
+    function fakeSubmit(form){
+      const note = document.getElementById('formNote');
+      note.style.display='block';
+      form.reset();
+    }
+  </script>
+  
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('brand').textContent = document.getElementById('siteName').textContent;
+
+    // Modo demo: convierte el envío del formulario en un mensaje de éxito.
+    // Para producción con GitHub Pages, usa un servicio de formularios (Formspree, Getform, Basin).
+    const form = document.getElementById('contactForm');
+    if (form){
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        const note = document.getElementById('formNote');
+        if (note) note.style.display='block';
+        form.reset();
+      });
+    }
+
+    // Ejemplo de Google Analytics (rellena con tu ID):
+    // window.dataLayer = window.dataLayer || [];
+    // function gtag(){dataLayer.push(arguments);} gtag('js', new Date());
+    // gtag('config', 'G-XXXXXXXXXX');
+  </script>
+</body>
+</html>
